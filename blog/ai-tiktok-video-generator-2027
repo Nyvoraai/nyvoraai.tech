@@ -452,7 +452,7 @@ height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
 <!-- HERO IMAGE -->
 <div class="hero-wrap reveal">
   <div class="hero-box">
-    <img onerror="this.closest(\'.hero-wrap\').remove()" src="https://nyvoraai.tech/assets/blog/ai-tiktok-video-generator-2027-thumbnail.webp" width="1200" height="630" loading="eager" alt="AI TikTok Video Generator 2027 - title card showing script, generate and edit steps"/>
+    <img onerror="this.closest('.hero-wrap').remove()" src="https://nyvoraai.tech/assets/blog/ai-tiktok-video-generator-2027-thumbnail.webp" width="1200" height="630" loading="eager" alt="AI TikTok Video Generator 2027 - title card showing script, generate and edit steps"/>
   </div>
 </div>
 
