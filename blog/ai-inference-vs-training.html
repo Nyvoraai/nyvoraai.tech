@@ -442,7 +442,7 @@ height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
   <p class="article-intro">You hear these terms constantly in tech news, but what do they actually mean? We break down the two distinct phases of an AI model's life: how it learns (training) and how it works (inference).</p>
   <div class="article-meta">
     <div class="meta-author">
-      <div class="meta-avatar">N<img src="https://nyvoraai.tech/assets/author-avatar.webp" alt="" onerror="this.remove()"/></div>
+      <div class="meta-avatar">N</div>
       <div><div class="meta-name">NyvoraAI Team</div></div>
     </div>
     <span class="meta-sep">·</span>
@@ -614,7 +614,7 @@ height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
   </div>
 
   <div class="author-box reveal">
-    <div class="meta-avatar" style="width:42px;height:42px;font-size:15px">N<img src="https://nyvoraai.tech/assets/author-avatar.webp" alt="" onerror="this.remove()"/></div>
+    <div class="meta-avatar" style="width:42px;height:42px;font-size:15px">N</div>
     <div>
       <h3>Written by the NyvoraAI Team</h3>
       <p>We demystify the technical side of AI for everyone. This guide was reviewed for accuracy in June 2026. Have a question about how AI models are built? <a href="https://nyvoraai.tech/contact">Reach out to us</a>—we love talking tech!</p>
@@ -1026,5 +1026,20 @@ body::after{background:#14B8A6;bottom:-18vmax;right:-15vmax;animation-delay:-8s}
 <script>
 (function(){var o=new IntersectionObserver(function(es){es.forEach(function(e){if(e.isIntersecting){e.target.classList.add('nv-in');o.unobserve(e.target)}})},{threshold:1});document.querySelectorAll('.prose h2').forEach(function(x){o.observe(x)})})();
 </script>
+<style id="nav-motion">
+body>nav{background:linear-gradient(110deg,#140F2E,#1D1745 50%,#0C2A33);border-bottom:0}
+body>nav::after{content:"";position:absolute;left:0;right:0;bottom:0;height:3px;background:linear-gradient(90deg,#8B5CF6,#22D3EE,#EC4899,#8B5CF6);background-size:200% 100%;animation:nvFlow 5s linear infinite}
+body>nav::before{content:"";position:absolute;bottom:-2px;left:0;width:11px;height:11px;border-radius:50%;background:#fff;box-shadow:0 0 14px 5px #22D3EE;z-index:2;animation:nvSignal 6s ease-in-out infinite alternate}
+@keyframes nvFlow{to{background-position:200% 0}}
+@keyframes nvSignal{to{left:calc(100% - 11px)}}
+.nav-links a{position:relative;padding:8px 0}
+.nav-links a::after{content:"";position:absolute;left:0;right:0;bottom:2px;height:2px;background:#22D3EE;transform:scaleX(0);transition:transform .3s}
+.nav-links a:hover::after,.nav-links a:focus-visible::after,.nav-links a.active::after{transform:scaleX(1)}
+.nav-cta,.nav-cta:hover{background:linear-gradient(90deg,#6D28D9,#BE185D,#6D28D9);background-size:200% 100%;color:#fff;animation:nvFlow 4s linear infinite}
+.mobile-nav.open a{animation:nvSlide .35s ease both}
+.mobile-nav a:nth-child(2){animation-delay:.05s}.mobile-nav a:nth-child(3){animation-delay:.1s}.mobile-nav a:nth-child(4){animation-delay:.15s}.mobile-nav a:nth-child(5){animation-delay:.2s}
+@keyframes nvSlide{from{opacity:0;transform:translateX(-18px)}}
+@media(prefers-reduced-motion:reduce){body>nav::before{display:none}body>nav::after,.nav-cta,.mobile-nav.open a{animation:none}}
+</style>
 </body>
 </html>
