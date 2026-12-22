@@ -49,7 +49,7 @@ j=d.createElement(s),dl=l!='dataLayer'?'&l='+l:'';j.async=true;j.src=
 
 <script type="application/ld+json">{"@context":"https://schema.org","@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"Home","item":"https://nyvoraai.tech/"},{"@type":"ListItem","position":2,"name":"Blog","item":"https://nyvoraai.tech/blog"},{"@type":"ListItem","position":3,"name":"AI Inference vs Training","item":"https://nyvoraai.tech/blog/ai-inference-vs-training"}]}</script>
 
-<script type="application/ld+json">{"@context":"https://schema.org","@type":"FAQPage","mainEntity":[{"@type":"Question","name":"What is the difference between AI training and inference?","acceptedAnswer":{"@type":"Answer","text":"Training is the process where an AI model learns from data by adjusting its internal parameters. Inference is the process where the trained model uses those parameters to make predictions or generate answers for new, unseen data."}},{"@type":"Question","name":"Which is more expensive: AI training or inference?","acceptedAnswer":{"@type":"Answer","text":"Training is typically much more expensive upfront because it requires massive computational power to process huge datasets. However, inference costs can add up significantly over time as millions of users interact with the model daily."}},{"@type":"Question","name":"Does an AI model continue to learn during inference?","acceptedAnswer":{"@type":"Answer","text":"Generally, no. Most modern AI models are 'static' during inference, meaning their internal weights do not change when they answer your questions. They only apply what they learned during the training phase."}},{"@type":"Question","name":"Why does AI inference need powerful hardware?","acceptedAnswer":{"@type":"Answer","text":"Even though inference is less intensive than training, it still requires complex mathematical calculations to be performed instantly. Powerful GPUs or specialized chips are needed to ensure low latency and fast response times for users."}}]}</script>
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"FAQPage","mainEntity":[{"@type":"Question","name":"What is the difference between AI training and inference?","acceptedAnswer":{"@type":"Answer","text":"Training is the process where an AI model learns from data by adjusting its internal parameters. Inference is the process where the trained model uses those parameters to make predictions or generate answers for new, unseen data."}},{"@type":"Question","name":"Which is more expensive: AI training or inference?","acceptedAnswer":{"@type":"Answer","text":"Training is typically much more expensive upfront because it requires massive computational power to process huge datasets. However, inference costs can add up significantly over time as millions of users interact with the model daily."}},{"@type":"Question","name":"Does an AI model continue to learn during inference?","acceptedAnswer":{"@type":"Answer","text":"Generally, no. Most modern AI models are 'static' during inference, meaning their internal weights do not change when they answer your questions. They only apply what they learned during the training phase."}},{"@type":"Question","name":"Why does AI inference need powerful hardware?","acceptedAnswer":{"@type":"Answer","text":"Even though inference is less intensive than training, it still requires complex mathematical calculations to be performed instantly. Powerful GPUs or specialized chips are needed to ensure low latency and fast response times for users."}},{"@type":"Question","name":"Can I run AI inference on my own computer?","acceptedAnswer":{"@type":"Answer","text":"Yes! Many smaller, open-source models can be run on modern laptops and desktops. Tools like Ollama and LM Studio make it easy to download and run these models locally for private, offline inference."}}]}</script>
 
 <style>
 *,*::before,*::after{box-sizing:border-box;margin:0;padding:0}
@@ -364,6 +364,18 @@ footer{background:var(--bg-2);border-top:1px solid var(--border);padding:56px 24
   body{font-size:16px}
 }
 </style>
+<link href="https://fonts.googleapis.com/css2?family=Atkinson+Hyperlegible:wght@400;700&display=swap" rel="stylesheet"/>
+<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.7.2/css/all.min.css"/>
+<style>.footer-social .fs-btn{width:44px;height:44px;justify-content:center;padding:0;font-size:19px}</style>
+<style>
+.footer-social .fs-btn[aria-label="Instagram"]{background:linear-gradient(45deg,#F58529,#DD2A7B,#8134AF);color:#fff;border-color:rgba(255,255,255,.25)}
+.footer-social .fs-btn[aria-label="Facebook"]{background:#1877F2;color:#fff;border-color:rgba(255,255,255,.25)}
+.footer-social .fs-btn[aria-label="X"]{background:#000000;color:#fff;border-color:rgba(255,255,255,.25)}
+.footer-social .fs-btn[aria-label="YouTube"]{background:#FF0000;color:#fff;border-color:rgba(255,255,255,.25)}
+.footer-social .fs-btn[aria-label="LinkedIn"]{background:#0A66C2;color:#fff;border-color:rgba(255,255,255,.25)}
+.footer-social .fs-btn[aria-label="Bluesky"]{background:#0085FF;color:#fff;border-color:rgba(255,255,255,.25)}
+.footer-social .fs-btn[aria-label="Tumblr"]{background:#36465D;color:#fff;border-color:rgba(255,255,255,.25)}
+</style>
 </head>
 <body>
   <!-- Google Tag Manager (noscript) -->
@@ -524,7 +536,7 @@ height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
 
   <div class="comparison-box reveal">
     <div class="comp-card training">
-      <div class="comp-title">🎓 Training</div>
+      <div class="comp-title">Training</div>
       <ul class="comp-list">
         <li>Goal: Learn patterns from data</li>
         <li>Frequency: One-time or periodic</li>
@@ -535,7 +547,7 @@ height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
       </ul>
     </div>
     <div class="comp-card inference">
-      <div class="comp-title">🚀 Inference</div>
+      <div class="comp-title">Inference</div>
       <ul class="comp-list">
         <li>Goal: Apply learned patterns</li>
         <li>Frequency: Continuous (every user query)</li>
@@ -669,13 +681,15 @@ height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
   <div class="footer-inner">
     <div class="footer-brand">
       <span class="footer-logo"><img src="https://nyvoraai.tech/assets/nyvora-logo.png" alt="NyvoraAI — AI News &amp; Tech" style="height:44px;width:auto;display:block;object-fit:contain;"/></span>
-      </span>
       <p>Your trusted source for original AI news, beginner guides, deep dives, and practical insights on artificial intelligence. Built for the AI generation.</p>
       <div class="footer-social">
-        <a href="https://www.instagram.com/nyvora_ai/" target="_blank" rel="noopener" class="fs-btn">Instagram</a>
-        <a href="https://www.facebook.com/profile.php?id=61591060353276" target="_blank" rel="noopener" class="fs-btn">Facebook</a>
-        <a href="https://x.com/nyvoraai_co" target="_blank" rel="noopener" class="fs-btn">X</a>
-        <a href="https://www.youtube.com/@Nyvora_ai" target="_blank" rel="noopener" class="fs-btn">YouTube</a>
+        <a href="https://www.instagram.com/nyvora_ai/" target="_blank" rel="noopener" class="fs-btn" aria-label="Instagram" title="Instagram"><i class="fa-brands fa-instagram" aria-hidden="true"></i></a>
+        <a href="https://www.facebook.com/profile.php?id=61591060353276" target="_blank" rel="noopener" class="fs-btn" aria-label="Facebook" title="Facebook"><i class="fa-brands fa-facebook-f" aria-hidden="true"></i></a>
+        <a href="https://x.com/nyvoraai_co" target="_blank" rel="noopener" class="fs-btn" aria-label="X" title="X"><i class="fa-brands fa-x-twitter" aria-hidden="true"></i></a>
+        <a href="https://www.youtube.com/@Nyvora_ai" target="_blank" rel="noopener" class="fs-btn" aria-label="YouTube" title="YouTube"><i class="fa-brands fa-youtube" aria-hidden="true"></i></a>
+        <a href="https://www.linkedin.com/company/nyvoraai" target="_blank" rel="noopener" class="fs-btn" aria-label="LinkedIn" title="LinkedIn"><i class="fa-brands fa-linkedin-in" aria-hidden="true"></i></a>
+        <a href="https://bsky.app/profile/nyvoraai.bsky.social" target="_blank" rel="noopener" class="fs-btn" aria-label="Bluesky" title="Bluesky"><i class="fa-brands fa-bluesky" aria-hidden="true"></i></a>
+        <a href="https://www.tumblr.com/blog/nyvoraai" target="_blank" rel="noopener" class="fs-btn" aria-label="Tumblr" title="Tumblr"><i class="fa-brands fa-tumblr" aria-hidden="true"></i></a>
       </div>
     </div>
     <div class="footer-col">
@@ -834,6 +848,183 @@ setTimeout(()=>{
     document.getElementById('side-popup').classList.add('show');
   }
 },8000);
+</script>
+<style>
+/* NyvoraAI theme upgrade: load after the page's own <style> */
+
+/* Calmer background, easier reading */
+.scanline,#orbField,.aura-3,.stars{display:none}
+.aura{opacity:.55}
+.prose{max-width:72ch}
+.prose p,.prose li{color:#B4C0D2}
+.article-title{text-wrap:balance}
+.title-glow{background:none;-webkit-text-fill-color:currentColor;color:var(--cyan)}
+
+/* Less hover movement on things that aren't clickable */
+.comp-card:hover,.step:hover,.flow-circle:hover{transform:none;box-shadow:none}
+
+/* Forms */
+.nl-form{flex-wrap:wrap;max-width:460px}
+.nl-input,.sp-input{min-height:48px;font-size:16px;min-width:0}
+.nl-input{flex:1 1 220px}
+.nl-btn,.sp-btn{min-height:48px;background:var(--cyan);box-shadow:none}
+.nl-btn:disabled,.sp-btn:disabled{opacity:.6;cursor:wait;transform:none}
+.form-status{flex-basis:100%;min-height:1.4em;margin:6px 0 0!important;font-size:14px!important;text-align:center}
+.form-status.ok{color:var(--green)!important}
+.form-status.err{color:var(--red)!important}
+.hp{position:absolute!important;left:-9999px}
+
+/* Table of contents: current section */
+.toc a[aria-current]{color:var(--cyan);font-weight:600}
+
+/* Phones: popup becomes a slim bottom sheet */
+@media(max-width:600px){
+  .nl-input{flex-basis:auto}
+  #side-popup{left:12px;right:12px;width:auto;bottom:12px;transform:translateY(140%)}
+  #side-popup.show{transform:none}
+  #side-popup .sp-icon,#side-popup .sp-text{display:none}
+  .sp-close{width:40px;height:40px;top:2px;right:2px}
+}
+</style>
+<script>
+// NyvoraAI upgrade: load after the page's own <script>
+(function () {
+  const store = {
+    get(k) { try { return localStorage.getItem(k); } catch (e) { return null; } },
+    set(k, v) { try { localStorage.setItem(k, v); } catch (e) {} }
+  };
+  const popup = document.getElementById('side-popup');
+
+  // Forms: spam trap, labels, clear status messages
+  document.querySelectorAll('.nl-form, #sp-form').forEach(form => {
+    const email = form.querySelector('input[type=email]');
+    email.setAttribute('aria-label', 'Email address');
+    email.setAttribute('autocomplete', 'email');
+    form.insertAdjacentHTML('beforeend',
+      '<input class="hp" type="text" name="_gotcha" tabindex="-1" autocomplete="off" aria-hidden="true">' +
+      '<input type="hidden" name="_subject" value="New NyvoraAI subscriber">' +
+      '<input type="hidden" name="page">' +
+      '<p class="form-status" role="status"></p>');
+    form.elements.page.value = location.pathname;
+  });
+
+  async function subscribe(e, form) {
+    e.preventDefault();
+    const btn = form.querySelector('button');
+    const status = form.querySelector('.form-status');
+    const label = btn.textContent;
+    btn.disabled = true;
+    btn.textContent = 'Subscribing…';
+    status.className = 'form-status';
+    status.textContent = '';
+    try {
+      const r = await fetch(form.action, { method: 'POST', body: new FormData(form), headers: { Accept: 'application/json' } });
+      if (!r.ok) throw new Error(r.status);
+      store.set('nv_subscribed', '1');
+      form.reset();
+      btn.textContent = 'Subscribed';
+      status.className = 'form-status ok';
+      status.textContent = 'You’re on the list.';
+      window.dataLayer = window.dataLayer || [];
+      window.dataLayer.push({ event: 'newsletter_signup', form_location: form.id === 'sp-form' ? 'popup' : 'article' });
+    } catch (err) {
+      btn.disabled = false;
+      btn.textContent = label;
+      status.className = 'form-status err';
+      status.textContent = 'That didn’t send. Check your connection and try again.';
+    }
+  }
+  window.handleNewsletter = subscribe;
+  window.handlePopupSubmit = subscribe;
+
+  // Popup: once at 55% scroll, never again after closing or subscribing
+  popupShown = true; // switches off the old 8-second and 40% triggers
+  const close = window.closePopup;
+  window.closePopup = () => { close(); store.set('nv_popup_closed', '1'); };
+  if (popup && !store.get('nv_subscribed') && !store.get('nv_popup_closed')) {
+    const onScroll = () => {
+      const d = document.documentElement;
+      if (d.scrollTop / (d.scrollHeight - d.clientHeight) < 0.55 || popupClosed) return;
+      popup.classList.add('show');
+      removeEventListener('scroll', onScroll);
+    };
+    addEventListener('scroll', onScroll, { passive: true });
+  }
+  if (popup) popup.inert = true;
+  if (popup) new MutationObserver(() => { popup.inert = !popup.classList.contains('show'); })
+    .observe(popup, { attributes: true, attributeFilter: ['class'] });
+
+  // Contents list built from the real headings, with the current one marked
+  const list = document.querySelector('.toc ol');
+  const heads = [...document.querySelectorAll('.prose h2[id]')];
+  if (list && heads.length) {
+    list.replaceChildren(...heads.map(h => {
+      const li = document.createElement('li');
+      const a = document.createElement('a');
+      const copy = h.cloneNode(true);
+      copy.querySelector('.h2-num')?.remove();
+      a.href = '#' + h.id;
+      a.textContent = copy.textContent.trim();
+      li.append(a);
+      return li;
+    }));
+    const io = new IntersectionObserver(entries => entries.forEach(en => {
+      if (!en.isIntersecting) return;
+      list.querySelectorAll('a').forEach(a => a.removeAttribute('aria-current'));
+      list.querySelector('a[href="#' + en.target.id + '"]').setAttribute('aria-current', 'true');
+    }), { rootMargin: '-80px 0px -70% 0px' });
+    heads.forEach(h => io.observe(h));
+  }
+
+  // Honest reading time
+  const badge = document.querySelector('.badge-read');
+  const article = document.querySelector('article.prose');
+  if (badge && article) badge.textContent = Math.max(1, Math.round(article.innerText.split(/\s+/).length / 220)) + ' min read';
+
+  // Menu button works from the keyboard
+  const ham = document.getElementById('ham');
+  ham?.addEventListener('keydown', e => {
+    if (e.key === 'Enter' || e.key === ' ') { e.preventDefault(); ham.click(); }
+  });
+  ham?.addEventListener('click', () => ham.setAttribute('aria-expanded', document.getElementById('mobileNav').classList.contains('open')));
+})();
+</script>
+<style id="light-theme">
+:root{--bg:#FBF9FF;--bg-2:#FFFFFF;--bg-3:#F1ECFB;--bg-card:#FFFFFF;--border:#E2D9F5;--border-bright:#C6B6EA;
+--cyan:#6D28D9;--cyan-dim:#4C1D95;--violet-bright:#BE185D;--green:#08704A;--amber:#8A5200;--red:#B42318;
+--text:#111827;--text-2:#2B3648;--text-3:#4F5B6F;--text-inv:#FFFFFF;--shadow-card:0 1px 3px rgba(17,24,39,.08);--glow-cyan:0 0 0 transparent;
+--font-display:'Atkinson Hyperlegible',system-ui,sans-serif;--font-body:'Atkinson Hyperlegible',system-ui,sans-serif;--font-mono:'Atkinson Hyperlegible',system-ui,sans-serif}
+body{font-size:18px;line-height:1.75}
+.bg-canvas,.scanline{display:none}
+.prose p,.prose li{color:var(--text-2)}
+.article-title,.prose h2{letter-spacing:0}
+.faq-body,.comp-list li,.step-body p,.trivia-box p,.key-takeaways li,.toc a{font-size:16px}
+/* keep header and footer dark so the logo stays visible */
+body>nav,.mobile-nav,footer{--bg-2:#0D1117;--bg-3:#111827;--border:#1E2D40;--text:#F1F4F9;--text-2:#C3CCDA;--text-3:#A3AEC0;--cyan:#5CC8FF;--text-inv:#080A0F}
+/* breadcrumb and contents are not the top bar */
+nav.breadcrumb,nav.toc{position:static;backdrop-filter:none;-webkit-backdrop-filter:none}
+nav.breadcrumb{background:none;border:0}
+nav.toc{background:var(--bg-card);border:1px solid var(--border)}
+</style>
+<style id="motion">
+.title-glow{background:linear-gradient(90deg,#6D28D9,#BE185D,#0F766E,#6D28D9);background-size:300% 100%;-webkit-background-clip:text;background-clip:text;-webkit-text-fill-color:transparent;animation:nvShift 7s linear infinite}
+@keyframes nvShift{to{background-position:300% 0}}
+body::before,body::after{content:"";position:fixed;width:46vmax;height:46vmax;border-radius:50%;pointer-events:none;z-index:0;filter:blur(80px);opacity:.16;animation:nvFloat 16s ease-in-out infinite alternate}
+body::before{background:#8B5CF6;top:-15vmax;left:-15vmax}
+body::after{background:#14B8A6;bottom:-18vmax;right:-15vmax;animation-delay:-8s}
+@keyframes nvFloat{to{transform:translate(9vmax,7vmax) scale(1.15)}}
+.article-hdr>*,.hero-wrap{animation:nvRise .7s ease both}
+.article-hdr>:nth-child(2){animation-delay:.1s}.article-hdr>:nth-child(3){animation-delay:.2s}.article-hdr>:nth-child(4){animation-delay:.3s}.hero-wrap{animation-delay:.4s}
+@keyframes nvRise{from{opacity:0;transform:translateY(24px)}}
+.prose h2 .h2-num{background:#6D28D9;color:#fff;border-color:#6D28D9}
+.prose h2.nv-in .h2-num{animation:nvPop .6s ease}
+@keyframes nvPop{50%{transform:scale(1.35) rotate(-6deg)}}
+.comp-card,.step,.rel-card{transition:transform .25s,box-shadow .25s}
+.comp-card:hover,.step:hover,.rel-card:hover{transform:translateY(-4px);box-shadow:0 10px 24px rgba(109,40,217,.15)}
+@media(prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}}
+</style>
+<script>
+(function(){var o=new IntersectionObserver(function(es){es.forEach(function(e){if(e.isIntersecting){e.target.classList.add('nv-in');o.unobserve(e.target)}})},{threshold:1});document.querySelectorAll('.prose h2').forEach(function(x){o.observe(x)})})();
 </script>
 </body>
 </html>
