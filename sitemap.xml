@@ -2,53 +2,37 @@
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:image="http://www.google.com/schemas/sitemap-image/1.1">
 <url>
 <loc>https://nyvoraai.tech/</loc>
-<lastmod>2026-12-22</lastmod>
+<lastmod>2026-12-28</lastmod>
 <changefreq>weekly</changefreq>
 <priority>1.0</priority>
 <image:image>
-<image:loc>https://nyvoraai.tech/assets/og-image.webp</image:loc>
-<image:title>NyvoraAI — Latest AI News, Tools &amp; Daily Expert Insights</image:title>
+<image:loc>https://nyvoraai.tech/og-image.png</image:loc>
+<image:title>NyvoraAI — Latest AI News, Tools &amp;amp; Daily Expert Insights</image:title>
 </image:image>
 </url>
 <url>
 <loc>https://nyvoraai.tech/blog</loc>
-<lastmod>2026-12-22</lastmod>
+<lastmod>2026-12-28</lastmod>
 <changefreq>weekly</changefreq>
 <priority>0.9</priority>
-<image:image>
-<image:loc>https://nyvoraai.tech/og-image.jpg</image:loc>
-<image:title>AI Blog — Guides, Explainers &amp;amp; Practical Tool Reviews</image:title>
-</image:image>
 </url>
 <url>
 <loc>https://nyvoraai.tech/ai-news</loc>
-<lastmod>2026-12-22</lastmod>
+<lastmod>2026-12-28</lastmod>
 <changefreq>weekly</changefreq>
 <priority>0.9</priority>
-<image:image>
-<image:loc>https://nyvoraai.tech/og-image.jpg</image:loc>
-<image:title>AI News: Latest Artificial Intelligence Headlines 2026</image:title>
-</image:image>
 </url>
 <url>
 <loc>https://nyvoraai.tech/about</loc>
-<lastmod>2026-12-22</lastmod>
+<lastmod>2026-12-28</lastmod>
 <changefreq>weekly</changefreq>
 <priority>0.9</priority>
-<image:image>
-<image:loc>https://nyvoraai.tech/assets/og-image.webp</image:loc>
-<image:title>About NyvoraAI — Who We Are, Our Mission &amp; AI Coverage</image:title>
-</image:image>
 </url>
 <url>
 <loc>https://nyvoraai.tech/contact</loc>
-<lastmod>2026-12-22</lastmod>
+<lastmod>2026-12-28</lastmod>
 <changefreq>weekly</changefreq>
 <priority>0.9</priority>
-<image:image>
-<image:loc>https://nyvoraai.tech/og-image.png</image:loc>
-<image:title>Contact NyvoraAI — Talk AI News, Write for Us &amp; Advertising</image:title>
-</image:image>
 </url>
 <url>
 <loc>https://nyvoraai.tech/ai-news/agentic-ai-business-workflows</loc>

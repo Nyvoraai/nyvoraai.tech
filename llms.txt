@@ -6,11 +6,11 @@ NyvoraAI publishes original articles only. Content is organized into two section
 
 ## Main Pages
 
-- [Home](https://nyvoraai.tech/): NyvoraAI delivers original, fact-checked AI news, machine learning trends, and expert insights — updated daily. No hype, no paywalls, free forever.
-- [Blog](https://nyvoraai.tech/blog): Explore in-depth AI guides, tool reviews, explainers, and expert analysis. Written clearly for everyone, from absolute beginners to tech professionals.
-- [AI News](https://nyvoraai.tech/ai-news): Get daily fact-checked AI news covering machine learning, LLMs, robotics, AI safety, and top tools. Original reporting published every day with no hype.
-- [About](https://nyvoraai.tech/about): NyvoraAI is a daily AI news platform delivering original, fact-checked coverage of artificial intelligence. Discover who we are and what we cover.
-- [Contact](https://nyvoraai.tech/contact): Contact NyvoraAI for editorial pitches, advertising partnerships, or general inquiries. Our team responds to all messages within 1–2 business days.
+- [Home](https://nyvoraai.tech/): NyvoraAI delivers original, fact-checked coverage of artificial intelligence — from groundbreaking research to everyday tools. No hype. Just clarity. Free forever.
+- [Blog](https://nyvoraai.tech/blog): Deep dives into the world of AI — written clearly for everyone, from beginners to professionals.
+- [AI News](https://nyvoraai.tech/ai-news): Fresh, fact-checked AI news covering foundation models, AI tools, safety, policy, robotics, and hardware.
+- [About](https://nyvoraai.tech/about): NyvoraAI was built because the AI world moves fast and most coverage is either too technical, too hyped, or both. We fix that.
+- [Contact](https://nyvoraai.tech/contact): Questions, story pitches, writing inquiries, or advertising partnerships — contact NyvoraAI and we read every message.
 
 ## AI News (179 articles)
 
