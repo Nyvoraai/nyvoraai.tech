@@ -1191,14 +1191,28 @@ svg {
 }
 
 .insight-art {
-  height: 155px;
+  position: relative;
+  width: 100%;
+  aspect-ratio: 16 / 9;
   border-radius: 12px;
-  background: linear-gradient(145deg, #eef2ff, #e0e7ff);
+  background: linear-gradient(135deg, #071b4b, #1e1b4b);
+  overflow: hidden;
   display: flex;
   align-items: center;
   justify-content: center;
   margin-bottom: 16px;
-  padding: 16px;
+}
+
+.insight-art img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  display: block;
+  transition: transform 0.5s var(--ease-expo);
+}
+
+.insight-card:hover .insight-art img {
+  transform: scale(1.06);
 }
 
 .insight-meta {
