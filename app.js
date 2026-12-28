@@ -136,6 +136,23 @@
       { threshold: 0.3 }
     );
     countEls.forEach((el) => countObs.observe(el));
+
+    const footerEl = document.querySelector('.akool-footer');
+    if (footerEl && !prefersReducedMotion) {
+      footerEl.classList.add('animate-ready');
+      const footerObs = new IntersectionObserver(
+        (entries) => {
+          entries.forEach((entry) => {
+            if (entry.isIntersecting) {
+              footerEl.classList.add('is-visible');
+              footerObs.unobserve(footerEl);
+            }
+          });
+        },
+        { threshold: 0.08 }
+      );
+      footerObs.observe(footerEl);
+    }
   } else {
     revealEls.forEach((el) => el.classList.add('is-visible'));
     countEls.forEach(animateCount);
